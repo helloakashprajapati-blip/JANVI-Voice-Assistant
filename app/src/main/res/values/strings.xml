@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">JANVI</string>
+    <string name="notification_channel_wake_word">Wake-Word Listener</string>
+    <string name="notification_channel_wake_word_desc">Keeps listening in the background for the wake phrase \"Janvi\".</string>
+    <string name="notification_channel_overlay">Floating Assistant Orb</string>
+    <string name="notification_channel_overlay_desc">Shows the floating JANVI trigger orb above other apps.</string>
+    <string name="notification_listening_title">JANVI is listening</string>
+    <string name="notification_listening_text">Say \"Janvi\" or tap to open the assistant.</string>
+    <string name="notification_overlay_title">JANVI floating orb active</string>
+    <string name="notification_overlay_text">Tap the glowing orb anytime to talk to Janvi.</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_ask">Ask</string>
+</resources>

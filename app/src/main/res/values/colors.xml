@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="obsidian_bg">#FF06070D</color>
+    <color name="surface_dark">#FF111320</color>
+    <color name="ic_launcher_bg">#FF0B0D18</color>
+    <color name="siri_cyan">#FF00D4FF</color>
+    <color name="siri_violet">#FF7B61FF</color>
+    <color name="siri_magenta">#FFFF2E93</color>
+</resources>
