@@ -132,7 +132,8 @@ class FloatingOverlayService : Service() {
                             .pointerInput(Unit) {
                                 detectDragGestures { change, dragAmount ->
                                     change.consume()
-                                    val lp = layoutParams ?: return@detectDragGestures
+                                    val lp = this@FloatingOverlayService.layoutParams
+                                        ?: return@detectDragGestures
                                     lp.x = (lp.x - dragAmount.x.roundToInt()).coerceAtLeast(0)
                                     lp.y = (lp.y - dragAmount.y.roundToInt()).coerceAtLeast(40)
                                     runCatching { wm.updateViewLayout(this@apply, lp) }
